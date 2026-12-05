@@ -11,10 +11,6 @@
 ![Database](https://img.shields.io/badge/database-SQLite3-003B57?style=flat)
 ![SQL Safety](https://img.shields.io/badge/sql_safety-Parameterized_(%3F)-2E7D32?style=flat)
 ![Validation](https://img.shields.io/badge/validation-Regex_%2B_ValueError-E65100?style=flat)
-![Dataset](https://img.shields.io/badge/inventory-32_Plants_%7C_9_Categories-43A047?style=flat)
-![Orders](https://img.shields.io/badge/sales-20_Orders-1565C0?style=flat)
-![Dependencies](https://img.shields.io/badge/dependencies-Zero_External-4CAF50?style=flat)
-
 ---
 
 ## 🎯 Executive Overview
